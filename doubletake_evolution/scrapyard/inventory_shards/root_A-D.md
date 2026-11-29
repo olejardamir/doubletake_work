@@ -1086,3 +1086,11 @@ Source live 7e67b815f173b733a6a23654bfe17a730958a985, historical 6183f1ac04c1c57
 | AGENT_X_ASSIMILATOR_COMPLETION_PROMPT.md | 1e507c05b5d62ed998eea13d320ae8f4eab03013 | ca6d8b17f803fea80158adef1549b841ccb6fbcc | e037a82dad7b35107ee1983488df0a6581c9ad3d | db448cb72237939981ad3538ca077340a92cf233 |
 | AGENT_X_ASSIMILATOR_COMPLETION_PROMPTL.md | 60efbfb2c003cfcf36cb1467a7c6e9d77c615eb6 | ca6d8b17f803fea80158adef1549b841ccb6fbcc | db448cb72237939981ad3538ca077340a92cf233 | 567a001606f6242a618c3a006ae8fa38122ab23e |
 Both complete original bodies read; current cluster retained a4dc8222a1a8bd32025c123fb5f579107c9f6122; DT-IP-0091 b7cb78a6e63529fbc33f41e6c72fe827c3a825b5 §§1–6, exact range and A–L map. External historical removal, not current retirement. Rights and independent review pending. Next source cursor in clustered.md record V15-NA-P-0091-46c399ae65ad.
+
+
+### V15-TOOLS-P-0092-a3cee4da52da — historical member lineage (author-only)
+| Historical path | Full blob/introduction | Reduced blob | Exact deletion parent | Historical removal |
+|---|---|---|---|---|
+| AGENT_X_FINAL_AGGRESSIVE_SLOP_ERADICATION_REMAINING_WORK.md | 6fb91f710c3aa9565c464b6d75abff93ffd2d497 / ca6d8b17f803fea80158adef1549b841ccb6fbcc | cc2f96ed39d85b18a6ae4000193365e7d2eba5f5 at 121848ddac9f1db903362c14b83ab6019d281a1e | 67dbbb18349cf6dd343a46ec4402634f4c90b218 | 63a6cf7d2a39936c1e8ce18f9d123e3a3d7a2488 |
+| AGENT_X_TOOLS_FINAL_CLOSURE_REMAINING_WORK.md | 40fb2b19d7afafe17725a2cfff603ce9c6d173a8 / b9da77d1dd68a513eaac244e3c9546639762e38b | none observed | 63a6cf7d2a39936c1e8ce18f9d123e3a3d7a2488 | a7102dfd93ebe321560bd7f9e663ae5d17f85dbd |
+Exact REST removal entries verified. Full cluster retained 6cff6b1cd796cf8d8c30f8f4797db1f07ff47c36; DT-IP-0092 8e49e8e4a4cbac97feefe75a4cd963af8f19c725 §§1–6. Historical removals not current retirements; rights and independent review pending. See clustered.md V15-TOOLS-P-0092-a3cee4da52da.
