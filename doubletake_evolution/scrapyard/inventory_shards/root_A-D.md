@@ -1131,3 +1131,12 @@ All three introduced d1f2d723b6ecddd925e421e617430a2cacc43598. Exact removed pat
 | AGENT_X_SEMANTIC_CONTRACT_MISMATCH_REPAIR.md | 9df40d2b0395a246ea0ef2aea8ea873a682e125a | aaf237a6858fd93fba5cac1b4acbf880efa810dc | d4dbe5fe1e2203cced3c877eefadc798252fb0e7 |
 | AGENT_X_REPEATED_SEMANTIC_TIMEOUT_REPAIR.md | 3307e54f6e12c368c7a2e895cab25e8b628949dc | 901f5f330d7183b31b2655b860d96f327b2424c0 | 0649d2e5b6aa5c5455d112e25bc97bc5f74db813 |
 DT-IP-0096 401b52f7b4d1a1d0f1692a8ff840e7baf95a49c0 §§1–6 author coverage, independent review and rights pending. Live cluster retained.
+
+
+### V15-SNAPSHOT-P-0097-fce4b3e80e79 — historical source lineage (not this execution's retirement)
+Both full originals introduced d1f2d723b6ecddd925e421e617430a2cacc43598; consolidated cluster ab2f343707ed0136d43a315a444afa16808264a8. Verified exact removal records:
+| Original path in scrapyard | Full/removed blob | Removal commit | Parent |
+|---|---|---|---|
+| AGENT_X_FINAL_TWO_GAP_CLOSURE.md | b4d1c7f5c8c9384c61a55caf93ac9c0458f9848a | 71c6090cd08d59e0a6d4c6357f4fed19081f3f0d | 90ca36980fffbd484491833e845b6f41223198d9 |
+| AGENT_X_FINAL_3_GAP_SEMANTIC_FIRST_CLOSURE.md | 05caa0ff4c5b4aa4b049dfb059bdbfcd414d4d83 | 90ca36980fffbd484491833e845b6f41223198d9 | ab2f343707ed0136d43a315a444afa16808264a8 |
+DT-IP-0097 53cbb464b28ccfc0471ad96ac437cd2b0e56e6e8; author coverage only, no independent certification. Live cluster retained.
