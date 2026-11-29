@@ -1094,3 +1094,8 @@ Both complete original bodies read; current cluster retained a4dc8222a1a8bd32025
 | AGENT_X_FINAL_AGGRESSIVE_SLOP_ERADICATION_REMAINING_WORK.md | 6fb91f710c3aa9565c464b6d75abff93ffd2d497 / ca6d8b17f803fea80158adef1549b841ccb6fbcc | cc2f96ed39d85b18a6ae4000193365e7d2eba5f5 at 121848ddac9f1db903362c14b83ab6019d281a1e | 67dbbb18349cf6dd343a46ec4402634f4c90b218 | 63a6cf7d2a39936c1e8ce18f9d123e3a3d7a2488 |
 | AGENT_X_TOOLS_FINAL_CLOSURE_REMAINING_WORK.md | 40fb2b19d7afafe17725a2cfff603ce9c6d173a8 / b9da77d1dd68a513eaac244e3c9546639762e38b | none observed | 63a6cf7d2a39936c1e8ce18f9d123e3a3d7a2488 | a7102dfd93ebe321560bd7f9e663ae5d17f85dbd |
 Exact REST removal entries verified. Full cluster retained 6cff6b1cd796cf8d8c30f8f4797db1f07ff47c36; DT-IP-0092 8e49e8e4a4cbac97feefe75a4cd963af8f19c725 §§1–6. Historical removals not current retirements; rights and independent review pending. See clustered.md V15-TOOLS-P-0092-a3cee4da52da.
+
+
+### V15-META-P-0093-cb92c5fa5222 — historical member transitions
+- DOUBLETAKE_AGENTIC_META_REASONING_IMPLEMENTATION_MISSION_v2_RESIDUAL_CLOSURE.md introduced d1f2d723b6ecddd925e421e617430a2cacc43598, full blob 552fef41ec2d1166f1e058eaa2de72ef8e574263, removed b7095de5d322f080a4682bdee44feff5646037e7 (parent 84646703042cd6eea17420970a46b60e241e85ad).
+- DOUBLETAKE_AGENTIC_META_REASONING_IMPLEMENTATION_MISSION_v3_15_CRITERIA_CLOSURE.md introduced same commit, full blob fde46435d106157f8ac884deb3f7dc1f6b3d02d3, removed aeecad0f5d5c57751633ae30fe2230d1fda1fcc7 (parent b7095de5d322f080a4682bdee44feff5646037e7). Exact removed path/blob confirmed via commits. Current cluster retained; historical removals not new retirements. DT-IP-0093 ff2a0b576742a89e07927921022bbcf9591b10a7, author mapping only.
