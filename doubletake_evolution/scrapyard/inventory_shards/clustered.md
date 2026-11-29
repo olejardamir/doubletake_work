@@ -52,3 +52,20 @@ Base a9cfd93d083c59f720a5188a5ad9e77787f769fa. Cluster sole introduction 45d779d
 
 ### V15-ALGO-P-0089-be2395491eda — 2026-11-29
 Base be2395491edabce3b9d77aa153b853191e5d4408. Full ALGO cluster 56fd286bf821c233ed61f88be61c4b81f9d8f331 at 41b13f0f0b559cb12053a1ba8e78f417ddcfa97b, BASE a258ddfa17dc85b4e89f8d9cdba17526d70afae9 (1260 lines), FOLLOW 8513d3f0751c71693a7676381d697d1ddf675c55 (855), both introduction b9da77d1dd68a513eaac244e3c9546639762e38b. Actual removals 48c5698480b12b8ed2059f70b102d85cc392b9bc and ba57bcf0ddc27ab39cf07ac4959144f3d5e5ca26 verified at exact commit files. Prior prompts 0040/0041/0044/0046/0051/0052/0059/0060/0061/0078/0085 inspected; independent need vs actual algorithmic substance distinct. New prompt f532413cb1a9c752ff67f33b9aa8850ccd144691 exact §§1–6 and P1–P5/N1–N14. Historical member rows added to root_A-D, author mapping not independent verdict, no new deletion. Next C oldest LLM7 remaining ten-member lineage frontier, alternate D historical-agentx-autonomous-completion-contract cluster. No private DT.
+
+
+### 2026-11-29 — V15-LLM7-C-0578cd32fc72
+- Reconciled the ten deletion-parent transitions left open by the 2026-11-28 lineage checkpoint, using exact Git commit file records and a nontruncated live tree at 0578cd32fc7228d1c9853be09a7e9a2b81c18b60. All paths absent; each deletion record says `removed` with the exact pre-merge blob in DT-IP-0071 section F. No re-read of already completed author mapping. Historical external removals only; independent whole-source/rights review still pending. Prompt `8064def9a17111113f83fc9109e00dc896df224a` unchanged. No current deletion.
+
+| Member path | Original blob | Removed blob | Deletion parent | Historical removal commit |
+|---|---|---|---|---|
+| 00_MAIN_PROMPT.md | 3093ec2d1ab888a3921bd258a9c26dbb62289734 | 1857e1525aa46f311db3979f5e393db2df380d9c | b37b015fc0f8642d8707dde4c60b0e8296104269 | b2a7fedca961d42aa6e8f9997bb92f06c24c79d6 |
+| 01_REPOSITORY_PROVIDER_ARCHITECTURE_AUDIT.md | 415b6f5c8a80d22a212c5c8baf9b82e738c363d8 | 1998f55b5ead7afe0e6149835f4867fc0536f3c6 | b2a7fedca961d42aa6e8f9997bb92f06c24c79d6 | 868a341bec8c91806a99f49dddacfaf9d858be85 |
+| 02_LLM7_LIVE_PROTOCOL_AND_CAPABILITY_PROBE.md | d56f73a0643a65b4d5aea815efdffd32db9115ae | f0f6861636159e44c5d6c684eac240f42d5bd917 | dd43837614a2e4255f7c184c7ea0c056fa4d3bed | 1dd5f6af0be0d28598ec55d2ccbf52129a86ec65 |
+| 03_LLM7_PROVIDER_DEFINITION_REGISTRY_AND_INSTALL.md | b4895bb1c8b1c187be15c8db35df3ce4f4fc5bc5 | 15e740dfafb78f60b88087eed91dbf9c6832ac4a | 54a34534c785c225b2064fda0c7e479c184625c2 | eb9632bf00c006e2897b9b8440cde7b8381b36b4 |
+| 04_LLM7_RUNTIME_TRANSPORT_AND_AUTHENTICATION.md | e4987706cad7770cbe01c832d51d48843a4b1615 | cbce3124d5bce21f393a5c92f4f355f31fe03231 | eb9632bf00c006e2897b9b8440cde7b8381b36b4 | 081ac8dc03f190a84cbccc27db83b86f093f39c4 |
+| 05_LLM7_DYNAMIC_MODEL_DISCOVERY_AND_SELECTION.md | d88d81ef714a11f45a32754966fc8dcdfb84da1b | 5a9ae738edf3fd2915b95dfcbe4c50725936e3a7 | 081ac8dc03f190a84cbccc27db83b86f093f39c4 | 0c8a7058a5aa504228f916dc90ad975a55f2191f |
+| 06_LLM7_SETUP_UX_AND_HEADLESS_CONFIGURATION.md | 746ea8632ea6c8873e002f84a21a7a752fb49087 | cfacc004a3d2d433dc8115edc72746d455729055 | c7bcc5bfd2b9cfca5b7d2fc78c1d40e31a026ef1 | bbb1158b4ac2c536b6fea9c2d23d3bf52a443369 |
+| 07_LLM7_STREAMING_TOOLS_AND_RESPONSE_COMPATIBILITY.md | 6b53c2ca4f7925f4bfd3c0761c87ed849daa9c9c | 5f764eaaa87c1fc1f9eddbd40c2cecff3476dd2a | 0c8a7058a5aa504228f916dc90ad975a55f2191f | 20290e60021a02f3d84fe9a2cda2cfdff08c015b |
+| 08_LLM7_TESTS_FAILURE_MODES_AND_REGRESSION.md | e8e54fb6104adafd329cc031f4d03a6ccd4b4fc8 | f4ea7c9200146ba74e8a0c52e7fb531c2f83caaf | 20290e60021a02f3d84fe9a2cda2cfdff08c015b | 88474db0d5e1ed1b3a064dd58307aeb94dcac591 |
+| 09_LLM7_FINAL_END_TO_END_VALIDATION.md | 13d24abd8768e2c5ce99fd329389b15eb281ecc6 | 7bfcba54accef6c0543b7bff3222e92700cb6848 | 88474db0d5e1ed1b3a064dd58307aeb94dcac591 | c7bcc5bfd2b9cfca5b7d2fc78c1d40e31a026ef1 |
