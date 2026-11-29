@@ -1121,3 +1121,13 @@ All four full originals introduced d1f2d723b6ecddd925e421e617430a2cacc43598; clu
 | AGENT_X_SPEC_DRIVEN_FALSE_NOOP_REPAIR.md | bbb6d89e321b350daf66ae3e8d2d56f5127e4b46 | same | 201ccaa662da7af87524df3dee8ba583e978a7b1 | 611ec305e614b376097c03c136af0e566e3c95af |
 
 S1 compact revision 521055c97891d01b8adc069017aeaf89843c062b. Author transfer DT-IP-0095 9da5eeba5ba0b7d61e697db9338fee12b9fa8811, §§1–6. Original live cluster retained, review/rights pending. No private DT execution.
+
+
+### V15-SEM-PROVIDER-P-0096-0053fc14fab8 — verified historical path removals (not current retirement)
+All three introduced d1f2d723b6ecddd925e421e617430a2cacc43598. Exact removed path/blob and parent verified:
+| Original path in scrapyard | Full/removed blob | Removal commit | Parent |
+|---|---|---|---|
+| AGENT_X_SEMANTIC_PROVIDER_BOOTSTRAP_REPAIR.md | f6a192f33d6dbd9a1ad0c9a3bd450e11566e129a | d4dbe5fe1e2203cced3c877eefadc798252fb0e7 | 7d821cf27479ed766861b779f86cbfac80f890a1 |
+| AGENT_X_SEMANTIC_CONTRACT_MISMATCH_REPAIR.md | 9df40d2b0395a246ea0ef2aea8ea873a682e125a | aaf237a6858fd93fba5cac1b4acbf880efa810dc | d4dbe5fe1e2203cced3c877eefadc798252fb0e7 |
+| AGENT_X_REPEATED_SEMANTIC_TIMEOUT_REPAIR.md | 3307e54f6e12c368c7a2e895cab25e8b628949dc | 901f5f330d7183b31b2655b860d96f327b2424c0 | 0649d2e5b6aa5c5455d112e25bc97bc5f74db813 |
+DT-IP-0096 401b52f7b4d1a1d0f1692a8ff840e7baf95a49c0 §§1–6 author coverage, independent review and rights pending. Live cluster retained.
