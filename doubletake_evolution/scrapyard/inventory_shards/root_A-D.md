@@ -1099,3 +1099,12 @@ Exact REST removal entries verified. Full cluster retained 6cff6b1cd796cf8d8c30f
 ### V15-META-P-0093-cb92c5fa5222 — historical member transitions
 - DOUBLETAKE_AGENTIC_META_REASONING_IMPLEMENTATION_MISSION_v2_RESIDUAL_CLOSURE.md introduced d1f2d723b6ecddd925e421e617430a2cacc43598, full blob 552fef41ec2d1166f1e058eaa2de72ef8e574263, removed b7095de5d322f080a4682bdee44feff5646037e7 (parent 84646703042cd6eea17420970a46b60e241e85ad).
 - DOUBLETAKE_AGENTIC_META_REASONING_IMPLEMENTATION_MISSION_v3_15_CRITERIA_CLOSURE.md introduced same commit, full blob fde46435d106157f8ac884deb3f7dc1f6b3d02d3, removed aeecad0f5d5c57751633ae30fe2230d1fda1fcc7 (parent b7095de5d322f080a4682bdee44feff5646037e7). Exact removed path/blob confirmed via commits. Current cluster retained; historical removals not new retirements. DT-IP-0093 ff2a0b576742a89e07927921022bbcf9591b10a7, author mapping only.
+
+
+### V15-HARVEST-P-0094-3f1074b3c414 — historical path transitions, author-only
+All introduced ca6d8b17f803fea80158adef1549b841ccb6fbcc. Exact path, full source blob, last working blob, last source revision, removal commit and removal parent verified:
+| Path | Original blob | Last working blob | Last source revision | Historical removal | Removal parent |
+| --- | --- | --- | --- | --- | --- | --- |
+| CURRENT_STATE_AUDIT.md | 2ce5cbca46e1aed5f3f212322ea0cd906c7e643a | dc4a13e656b26937109c17a53ef56fb3979d28c0 | 98f06c11edb890acb7a37e4513fa87277c712fcd | 746ac96b95af54547167ce94791eaff6c164cc0b | 5f3c0a77ba2711cecf19b7ea9a7567c6a75fbba4 |
+| DONOR_MODULE_DISPOSITION_MATRIX.md | b634d27a527e107e9af6df3929a96b42ac616498 | f6022de2f82ce921142e2ab23f7ee8d8c9f27842 | 34e6d2be345efc50abba8a9059764e9a794e0e21 | 2e3f9f45f401733a9774cb8b2f778ce1773343f8 | 746ac96b95af54547167ce94791eaff6c164cc0b |
+DT-IP-0094 788ff976382e55c1590d4d3c05a4a0ccdc563066; source coverage mapping author-only, rights/independent review pending. Historical removals not current retirements.

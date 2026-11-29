@@ -49,3 +49,21 @@ Initial index snapshot historical; body-access verification performed against `b
 | 07_LLM7_STREAMING_TOOLS_AND_RESPONSE_COMPATIBILITY.md | 6b53c2ca4f7925f4bfd3c0761c87ed849daa9c9c | 5f764eaaa87c1fc1f9eddbd40c2cecff3476dd2a | 0c8a7058a5aa504228f916dc90ad975a55f2191f | 20290e60021a02f3d84fe9a2cda2cfdff08c015b |
 | 08_LLM7_TESTS_FAILURE_MODES_AND_REGRESSION.md | e8e54fb6104adafd329cc031f4d03a6ccd4b4fc8 | f4ea7c9200146ba74e8a0c52e7fb531c2f83caaf | 20290e60021a02f3d84fe9a2cda2cfdff08c015b | 88474db0d5e1ed1b3a064dd58307aeb94dcac591 |
 | 09_LLM7_FINAL_END_TO_END_VALIDATION.md | 13d24abd8768e2c5ce99fd329389b15eb281ecc6 | 7bfcba54accef6c0543b7bff3222e92700cb6848 | 88474db0d5e1ed1b3a064dd58307aeb94dcac591 | c7bcc5bfd2b9cfca5b7d2fc78c1d40e31a026ef1 |
+
+
+### V15-HARVEST-P-0094-3f1074b3c414 — historical path transitions, author-only
+All introduced ca6d8b17f803fea80158adef1549b841ccb6fbcc. Exact path, full source blob, last working blob, last source revision, removal commit and removal parent verified:
+| Path | Original blob | Last working blob | Last source revision | Historical removal | Removal parent |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01_revalidate_and_disposition.md | df695e0556ab926f03cf1f59c91841fab4fb0d9a | 6688846ab15a72d50c88c70a9d9696ee5709b611 | 79b4ba9bef2fe8183a8391bcfea1989af01c4c77 | 559858fa8da5c08e10668a8fdb96838c72043725 | 10aa5aa6f42e3f025d52248808eaef32fcd06bdc |
+| 02_gate_b_contract_integration.md | e9b17035387e8680f5ec2328fb51c7765edc43a8 | 0a4aec9bbfd3b26365c6fa4968c081a90027a638 | bbc627ce42ff66055f1dac550ca806af7a74fd72 | 1a9520e966154314433a759a15005feb8fdff663 | 559858fa8da5c08e10668a8fdb96838c72043725 |
+| 03_semantic_embedding_grounding.md | 046070224ecad6f037676438af00dcef130e9fa4 | 06f3081f219552203852b42fb6b0f55ee6ac574b | dc1390b51a0e7f39415f8e7f44eeb5f72bba2273 | 0c0c6a4ddffea98fa977f73092ee649bc32e7ed1 | 1a9520e966154314433a759a15005feb8fdff663 |
+| 04_generation_scheduler_integration.md | bc1de84d7f1c4be97cff5b4636be048c45184b71 | f177d789d16b1f5cc53b41644d5725de3de8369f | 8edb589343c4915533084a6a0a4bbf57a4358c42 | 199eec3164c9eb46539897ca592fc0c43acf6921 | 0c0c6a4ddffea98fa977f73092ee649bc32e7ed1 |
+| 05_evaluation_promotion_integration.md | 47bb697da972c59b0ce3cfe402c3b0628f6e07ac | 39ec0cd88e2657862fa7961bfe8b67a104457555 | 1a8f270aac118fa362629c4fd91d80bf2b44618e | 2f22613023b24aa964ea68448c3f459806fb4e14 | 199eec3164c9eb46539897ca592fc0c43acf6921 |
+| 06_persistence_migration_recovery.md | d2a2eed040d64d1e9d04c235e2bc59a24a53a555 | 1e9c6eb4924abe89a4ae4378ee771018f5760952 | 280605a07b232624dab55fd91b373a06c7944d0d | 96fc6aab5c450bc704eb6472196b991f7e2ce1c2 | 2f22613023b24aa964ea68448c3f459806fb4e14 |
+| 07_real_api_ui_inventory.md | f077f15df62d12bbda19ed5f832ff3e6b84b17cc | 572d3e80a22d9de12beaa1939e020053911927ff | a7089b86985812c978061ced99b3ee18f60eb085 | 12e6a19078f32330cb14a8ea13310178efb0a6db | 96fc6aab5c450bc704eb6472196b991f7e2ce1c2 |
+| 08_benchmark_holdout.md | 9f5ca876be588f7249cd55e2c078b7a606ee84f7 | 9ac87fe414f86f76b7352b7d08a23a913487caf7 | 0373d15b9cdaf55aac05a972f6ec76c51318e571 | 1b22f4c0e3fe022bb8f820ae224d155e37f79e63 | 12e6a19078f32330cb14a8ea13310178efb0a6db |
+| 09_strict_e2e_ci.md | 4465231b2ba76b867290031d365a2bd7f9959267 | 350060eba69d56d3eafab4594e30cd13e708128e | 1a4976655c1d526d052742e92887b03345c37294 | 22d46b4c265f024379c1afc9b432c8b1ff50f600 | 1b22f4c0e3fe022bb8f820ae224d155e37f79e63 |
+| 10_parallel_stack_cleanup.md | 444a6a23a39f7c1f64f71493a6d63d5e272fca9b | 444a6a23a39f7c1f64f71493a6d63d5e272fca9b | ca6d8b17f803fea80158adef1549b841ccb6fbcc | c35fc58ee32a388922791891819631c44c00a2b0 | e722579dec2f5fbeed285e25571a2741eeec0147 |
+| 11_final_10_10_audit.md | 40f8ae4f936c0733c5f38cfbf97ebec4cbadac09 | 40f8ae4f936c0733c5f38cfbf97ebec4cbadac09 | ca6d8b17f803fea80158adef1549b841ccb6fbcc | 7be2c54228110bea476a766801603b1e54ca1071 | c35fc58ee32a388922791891819631c44c00a2b0 |
+DT-IP-0094 788ff976382e55c1590d4d3c05a4a0ccdc563066; source coverage mapping author-only, rights/independent review pending. Historical removals not current retirements.

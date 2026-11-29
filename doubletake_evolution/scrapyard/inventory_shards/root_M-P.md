@@ -59,3 +59,13 @@ Initial index snapshot historical; body-access verification performed against `b
 
 ### V15 D/P — five historical semantic-pilot members mapped conditionally
 - V15-SP-P-0083-47fac307f2d8; DT-IP-0083 3f2b594ae9fce8e5c19a930f84e4bf1cf107260e §1 and §7 map SP-01–05 separately to §§3–6/P1–P4/N1–N6. Original/distilled commit/path/blob pairs recorded in clustered.md. Historical removals verified in prior transaction V15-SP-C-6844dcffd8e0; not this run's deletion. Author review only; original market-specific data and claims excluded from proposed implementation scope pending independent review, rights unresolved. Next A independent historical source-to-prompt and exclusion reconciliation, not physical deletion. No assignment available.
+
+
+### V15-HARVEST-P-0094-3f1074b3c414 — historical path transitions, author-only
+All introduced ca6d8b17f803fea80158adef1549b841ccb6fbcc. Exact path, full source blob, last working blob, last source revision, removal commit and removal parent verified:
+| Path | Original blob | Last working blob | Last source revision | Historical removal | Removal parent |
+| --- | --- | --- | --- | --- | --- | --- |
+| MAIN_EXECUTE_REMAINING_HARVEST_WORK.md | 4a5682905e5f21f3b0a5a4e3ab552c27ce51fa8c | 96f9d52276a4968fec98e39bb3e3cf8e5f8b5044 | 734d3def318033d9b023c14da6b805ff30ea165e | 10aa5aa6f42e3f025d52248808eaef32fcd06bdc | 2e3f9f45f401733a9774cb8b2f778ce1773343f8 |
+DT-IP-0094 788ff976382e55c1590d4d3c05a4a0ccdc563066; source coverage mapping author-only, rights/independent review pending. Historical removals not current retirements.
+
+Intermediate MAIN reference migration e722579dec2f5fbeed285e25571a2741eeec0147 blob f3567f9b2560b589c2d913fdb942576ca89a633e fully read; Tasks 10/11 mapped to D01 closure.
