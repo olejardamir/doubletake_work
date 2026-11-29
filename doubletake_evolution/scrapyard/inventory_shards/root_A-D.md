@@ -1108,3 +1108,16 @@ All introduced ca6d8b17f803fea80158adef1549b841ccb6fbcc. Exact path, full source
 | CURRENT_STATE_AUDIT.md | 2ce5cbca46e1aed5f3f212322ea0cd906c7e643a | dc4a13e656b26937109c17a53ef56fb3979d28c0 | 98f06c11edb890acb7a37e4513fa87277c712fcd | 746ac96b95af54547167ce94791eaff6c164cc0b | 5f3c0a77ba2711cecf19b7ea9a7567c6a75fbba4 |
 | DONOR_MODULE_DISPOSITION_MATRIX.md | b634d27a527e107e9af6df3929a96b42ac616498 | f6022de2f82ce921142e2ab23f7ee8d8c9f27842 | 34e6d2be345efc50abba8a9059764e9a794e0e21 | 2e3f9f45f401733a9774cb8b2f778ce1773343f8 | 746ac96b95af54547167ce94791eaff6c164cc0b |
 DT-IP-0094 788ff976382e55c1590d4d3c05a4a0ccdc563066; source coverage mapping author-only, rights/independent review pending. Historical removals not current retirements.
+
+
+### V15-SEM-AUTH-P-0095-529bba0e0c37 — historical lineage, no new retirements
+All four full originals introduced d1f2d723b6ecddd925e421e617430a2cacc43598; cluster introduced a6425c8009375edd7587aec1a09583413f1e18bf. Exact removed path/blob verified in commit records:
+
+| Original path in scrapyard | Full blob | Last removed blob | Removal commit | Parent |
+|---|---|---|---|---|
+| AGENT_X_GOVERNED_SEMANTIC_KWARG_FORWARDING_FIX.md | 1612783d0cb3f13daeff9e14488383996e491a17 | 3f110552db948083d20a48b5e9ca9a2a815d59a8 | 6dc9d5ec298de023afda0b713f4497ff62987116 | a6425c8009375edd7587aec1a09583413f1e18bf |
+| AGENT_X_SEMANTIC_PROMPT_GOVERNANCE_DEADLOCK_REPAIR.md | 82055f8f3d4101b1285ac05af062797af1b9690f | same | b2e4c51bfa87e25fe04a8885c45ca6a3c4c3c48a | 6dc9d5ec298de023afda0b713f4497ff62987116 |
+| AGENT_X_SEMANTIC_WRITE_SET_RESOLUTION_REPAIR.md | e446916997c2a156cb13c863222f5d4fc3f2f578 | same | 611ec305e614b376097c03c136af0e566e3c95af | b2e4c51bfa87e25fe04a8885c45ca6a3c4c3c48a |
+| AGENT_X_SPEC_DRIVEN_FALSE_NOOP_REPAIR.md | bbb6d89e321b350daf66ae3e8d2d56f5127e4b46 | same | 201ccaa662da7af87524df3dee8ba583e978a7b1 | 611ec305e614b376097c03c136af0e566e3c95af |
+
+S1 compact revision 521055c97891d01b8adc069017aeaf89843c062b. Author transfer DT-IP-0095 9da5eeba5ba0b7d61e697db9338fee12b9fa8811, §§1–6. Original live cluster retained, review/rights pending. No private DT execution.
