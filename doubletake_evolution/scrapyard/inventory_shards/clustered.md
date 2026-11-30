@@ -104,3 +104,6 @@ Full live cluster b37858eed3b49bcde4b91478d451be2688a078e2 and both complete his
 
 ### V15-HARVEST-UI-0094-49053293ad9b — prompt revision binding
 CL-HARVEST-001 597ce92067daa20db662e6bb4f997177ddae0d00, previously mapped in DT-IP-0094 §§1–7 at 788ff976382e55c1590d4d3c05a4a0ccdc563066, remains unchanged and retained; new prompt fd6b097448157026c8fda9fbd3d914d3fb448748 appends §8 without changing §§1–7. Independent review pending for current full prompt and source lineage; no retirement or independent verdict.
+
+### V15-HARVEST-CURRENT-0094-9b889b4cdad9 — prompt revision binding
+CL-HARVEST-001 remains unchanged and retained. DT-IP-0094 fd6b097448157026c8fda9fbd3d914d3fb448748 → 3a40bcc4187d8106cf6f16db939880d0b7ae6cab appends §9 and clarifies earlier Gate B wording as eligibility, not canonical effect authorization; §§1–8 unchanged. Full independent review remains pending.
