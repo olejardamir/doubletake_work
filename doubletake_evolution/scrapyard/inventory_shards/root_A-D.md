@@ -1717,3 +1717,8 @@ Certificate V16-AE-0077-ADAPTIVE-be8d61c1804a read back at 90985f5b2009853b3a8f0
 ### V16-F-0077-ADAPTIVE-a3a631109f37 — RETIRED_CONFIRMED
 
 V16-F-0077-ADAPTIVE-a3a631109f37: RETIRED_CONFIRMED / SAME_AGENT_VERIFIED; source 94af46971f70a9cfdacce8e81118bff0f1dda658 recovered at a86a91d50572e1086545bc8fc0d634dcdc9ee2dd, introduction ancestry ahead; certificate 90985f5b2009853b3a8f055e86d5eb7709bc3b83, deletion a3a631109f37286185d5a9c37d6e856dede40d87, exact absence in nontruncated remote tree 2157c5641f40de778d7224e3d630039d39d9b40e, prompt fd7422249c539b43d403f624bd77839680b47eff unchanged. Earlier two certificates preserved via V16-RB-0077-ADAPTIVE-be8d61c1804a. Primary, companion and adaptive v2 retired; multi-engine master retained. 107 live originals (94 root, 13 clustered, zero incoming), 112 prompts. Next A multi-engine master 9856cb1dcf68c157e97a9398393bf4c1007a714b; preserve prior three source certificates if prompt amended, verify bridge. No private DT, network, browser or application tests.
+
+
+### V16-BP-0077-MULTI-57d0efefb968 — multi-engine master exact supplement
+
+Full 564-line source 9856cb1dcf68c157e97a9398393bf4c1007a714b, sole identical intro a86a91d50572e1086545bc8fc0d634dcdc9ee2dd. Source-first comparison identified exact L0/L1/L2/handover/host/peer constraints, optional-provider and source-query privacy, full field/actual UI receipt, explicit stage+12 criterion conjunction and final machine field roster. Append §14/P20–22/N18–20 fd7422249c539b43d403f624bd77839680b47eff → 3a57af85d857272cb54b5d968a07a08212ae52df; exact §§1–13 preserved. Three earlier original retirements require separate compatible revision bridges before E; no new author-only certification. No private DT/test. Next A.
