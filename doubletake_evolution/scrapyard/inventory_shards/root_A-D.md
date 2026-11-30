@@ -1679,3 +1679,8 @@ Document falsification compared: irrelevant seven pages with 200 and hashes, inc
 ### V16-RB-0077-LIVE-123d65ddf658 — compatible revision bridge, not new companion reviewer verdict
 
 Earlier companion certificate V16-AE-0077-LIVE-a13eedd4a696 at a4665b5e2406565ce8074057865ee9a60e1e8c76 and finalization V16-F-0077-LIVE-5fc6b13c9277 remain pinned to b2e26acfb43e4a50c9a7271272fd46b7adefb47d. Refetched previous and current prompt; entire §§1–11 and fixtures exact byte prefix, §12 additions only strengthen shared existing controls (red/green, actual artifact independent verifier, current authenticated runtime identity, no authorization expansion, no weaker live outcome, B1/B7 separation unchanged). No contradictory instruction, weakened permission, obsolete source binding or changed prior fixture. Bridge coverage to 051d32a417666749847fbcd810b7ee7514dd50e3 for unchanged companion predicates, prior absence proof retained, no new companion deletion credit or independent reviewer claim. Other two source lineages remain unverified and retained.
+
+
+### V16-E-0077-PRIMARY-2c8c903824ca — deletion awaiting remote verification
+
+Certificate V16-AE-0077-PRIMARY-123d65ddf658 read back at 2c8c903824ca1fafd8a5910620dbb812af914e6a; source 4868c682a00e04c891e8268810931e05cd47ccbe, prompt 051d32a417666749847fbcd810b7ee7514dd50e3, shard 26c99fe1e515b16f778e3d79a4d73e2f1d50316c, queue 63a7a62ca2f7dd006aa29bd711568476f66f32e7, index 9cfab0d2f239a270538350a383dc0e118b7255ec. Exact individually guarded primary deletion and this checkpoint only; next remote absence/history verification then F. Other source lineages untouched.
