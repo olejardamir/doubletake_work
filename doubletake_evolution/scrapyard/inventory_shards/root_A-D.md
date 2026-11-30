@@ -1527,3 +1527,7 @@ Separate source-first review at 54346c6856d87ed0c88eb049adaa71f94f39abfc, exact 
 
 ### V16-E-0067-DELTA-c83380a46254 — deletion awaiting remote verification
 Certificate read back at c83380a46254274c625fd1005583fcedf98a1add; exact scrapyard/DOUBLETAKE_IMPASSE_NATIVE_COGNITIVE_CONTROL_FINAL_DELTA_CLOSURE_OFFLOADED_2026-10-04.md 53115f3107da99c17da5495880abad0d074ea1e7; prompt 2c3294db7f028e1c557f01c5daed86bf312ea9cc; shard 40243974510eb1d582059dece2baefa1d574247c, queue 6ad1b0cf5a59be9cefb0ed78ac5822104b5e6b44, index 04234516f11d8fe09e11f7c4918fc3b75a9213d8. Delete only this original by guarded tree/commit/ref CAS. DT-IP-0064 separate and unchanged. Next remote complete tree absence, retained historical source/ancestry, prompt/queue/index/shard readback and finalization. Not RETIRED_CONFIRMED yet.
+
+
+### V16-F-0067-DELTA-f74618c3bd4b — RETIRED_CONFIRMED
+Remote f74618c3bd4b4c49a26828e8a45b96c241daa94f; complete recursive tree cc579a70fb1f43b4a43b6d3171bef63ff037c093 nontruncated, exact original absent; historical 53115f3107da99c17da5495880abad0d074ea1e7 fetched at retained ancestor d1f2d723b6ecddd925e421e617430a2cacc43598, ancestry ahead; prompt 2c3294db7f028e1c557f01c5daed86bf312ea9cc unchanged, certificate c83380a46254274c625fd1005583fcedf98a1add and guarded deletion checkpoint read back. Queue/index finalized, DT-IP-0064 separate unchanged. 114 live originals. No private DT access/tests. Next A another source; no pending deletion.
