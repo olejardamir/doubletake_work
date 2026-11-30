@@ -107,3 +107,6 @@ CL-HARVEST-001 597ce92067daa20db662e6bb4f997177ddae0d00, previously mapped in DT
 
 ### V15-HARVEST-CURRENT-0094-9b889b4cdad9 — prompt revision binding
 CL-HARVEST-001 remains unchanged and retained. DT-IP-0094 fd6b097448157026c8fda9fbd3d914d3fb448748 → 3a40bcc4187d8106cf6f16db939880d0b7ae6cab appends §9 and clarifies earlier Gate B wording as eligibility, not canonical effect authorization; §§1–8 unchanged. Full independent review remains pending.
+
+### V15-HARVEST-DESIGN-0094-1460305d192e — prompt revision binding
+CL-HARVEST-001 unchanged retained. DT-IP-0094 3a40bcc4187d8106cf6f16db939880d0b7ae6cab → d6a6d83cfdefbed7cee80a6a7aae3ba6186383d7 adds §10 only, prior clauses preserved; independent review pending.
