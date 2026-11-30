@@ -1750,3 +1750,8 @@ V16-F-0077-MULTI-6e91a90bc71d: RETIRED_CONFIRMED / SAME_AGENT_VERIFIED; source 9
 ### V16-BP-0074-df8c1a320210 — native search exact supplement
 
 Full 351-line current 734ce4e681d458cc8939b7ab7074f543cedcde7d, sole identical intro d88253696ed8abf769846b7f518ea19412fae5be, owner-associated add-file entry verified. Source-first author comparison found missing explicit shared-work blob pin, proof-method/coverage distinctions, all-witness/order/collision, exact pre-/post-effect fences, measured activation and certified-scope automatic enablement, interstage cancellation/restart, complete holdout metric/threshold and final report requirements. Append §8/P74-07–09/N74-11–13 42d1e1b4e54b68d45d2acbf18f2894021b5edff2 → 41675443388207a38cb0b582c4cb460f9815604b; all prior bytes and related cross-source mappings preserved. Source engineering prose distinguished from unavailable cited excerpt; future rights and applicability guarded. Source retained; separate A next. No private DT/app tests.
+
+
+### V16-BP-0074-SCHEMA-92f87e5e0a64 — review-discovered schema refinement
+
+Separate source-first review V16-A-0074-92f87e5e0a64 refetched complete original and identical historical 734ce4e681d458cc8939b7ab7074f543cedcde7d, prompt 41675443388207a38cb0b582c4cb460f9815604b, exact old prefix. GAP_FOUND source §4 lines 81–122: compact generic typed-binding summary insufficiently explicit for five record schemas and their reference/validation obligations. Additional §3 policy refusal/tie/bound and §5 rule registry clarifications. Append §8.1 P74-10/N74-14 → 28316f39b276b58053cfe780595ae02dc502aeac, preserving all previous bytes. Source retained; fresh verification required. No application test or private access.
