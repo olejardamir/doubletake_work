@@ -1707,3 +1707,8 @@ Document-level falsifiers checked: genuine nonresearch request still invokes own
 ### V16-RB-0077-ADAPTIVE-be8d61c1804a — compatible revision bridge, not a new independent verdict
 
 Prior companion certificate V16-AE-0077-LIVE-a13eedd4a696 (b2e26acfb43e4a50c9a7271272fd46b7adefb47d, bridge V16-RB-0077-LIVE-123d65ddf658 to 051d32a417666749847fbcd810b7ee7514dd50e3) and primary V16-AE-0077-PRIMARY-123d65ddf658 at 051d32a417666749847fbcd810b7ee7514dd50e3 retained. Current fd7422249c539b43d403f624bd77839680b47eff has entire prior §§1–12 exact prefix. §13 further constrains shared runtime, source evidence, same-run correlation, security/no-web/permission, A17–A20/G11 and all existing independent verification; exact legacy engineering state explicitly non-live, no contradiction/weakening. Existing source mappings and P/N IDs unchanged; no fresh verdict claimed on previously reviewed clauses; bridge only preserves prior certified predicates. Both prior physical absence proofs remain unchanged, no double-count. Multi-engine source remains separately pending.
+
+
+### V16-E-0077-ADAPTIVE-90985f5b2009 — deletion awaiting remote verification
+
+Certificate V16-AE-0077-ADAPTIVE-be8d61c1804a read back at 90985f5b2009853b3a8f055e86d5eb7709bc3b83; source 94af46971f70a9cfdacce8e81118bff0f1dda658, prompt fd7422249c539b43d403f624bd77839680b47eff, shard 28ba0421744ab74b5ccef289634c676b2225c632, queue d8ac84228b42eb4b190786e2c8f358ac9855aeb0, index 56814b55c2b45d09d53febec10372a1bf8823f14. Exact individually guarded adaptive deletion and this checkpoint only; next remote absence/history verification then F. Other source lineages untouched.
