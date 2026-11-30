@@ -1587,3 +1587,8 @@ V16-F-0063-b1eff2e0af14: RETIRED_CONFIRMED / SAME_AGENT_VERIFIED; source 0ad9727
 ### V16-BP-0075-EXCLUSIVE-2ce21b2c118e — exact supplement published
 
 Source-first audit of full 236-line current/identical introduction 09137b4cc4d563893c9f6767df6a1689dcd6336a at a86a91d50572e1086545bc8fc0d634dcdc9ee2dd identified explicit L0/L1/L2, existing-tool-only, atomic/concurrent ownership, proxy roster/limitations, adaptive comparison threshold, full rendered UI path, distinct driver and mission SHA and NOT_VERIFIED evidence, synthetic-only employer boundary, restart/upgrade/rollback, per-gate receipt and final adversarial falsifiers. Append §9 S75-A–D/P8–11/N8–11 to 4cd8a874c376707a19108fa8ee47718c027e45f9 → 2ef68af717381926d9000b626ca14d1147eac020; no previous bytes changed; all ten inventory/queue and index scanned for old SHA/ID/source. Two older cross-maps refer to §§2–7; unchanged bytewise. Source retained; separate A review and rights reconciliation pending. No DT execution or tests.
+
+
+### V16-BP-0075-GATE0-68d27c306375
+
+Separate source-first comparison at 68d27c306375a4ba6b940468b3748fe2f177caec, full source/intro identical: remaining explicit Gate 0 three-way conjunction, shared contracts, actual inventory/locks, interrupted run and repo-not-response deliverable counterexample. Append §9.1/P12/N12 to 2ef68af717381926d9000b626ca14d1147eac020 → 3b286833699841cf7dbd105d32af2193a84a1d86; all previous bytes preserved. Re-review required; source retained.
