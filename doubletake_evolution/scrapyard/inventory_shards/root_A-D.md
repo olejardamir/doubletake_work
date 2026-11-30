@@ -1447,3 +1447,6 @@ Separate source-first pass after B publication, base 6e2efdbd1d57e181a36eb3f47ba
 
 ### V16-E-0086-OFFLOAD — retirement transaction awaiting verification
 Certificate bc6cf43226c3eb435f6cbde5d4cecc31ccb3d049 read back; exact source b13727f29f13b2381f11ac4c96f92333c86f9ebf, prompt c6f4fe3a6b795f41dfd324ad0ddd9cac4c9874fe, shard 696f519758d661639977c69296e99316f65afa81, queue 3746e69435436da8c4d163ddc769dbf24ca3ca21, index 64fc8ba7877fb362300b612da9e84733551ed66f. Individually delete scrapyard/DOUBLETAKE_CRITERION_M_RUNTIME_BLOCKER_FINAL_CLOSURE_OFFLOADED_2026-10-05.md with expected-head guard. Not RETIRED_CONFIRMED yet.
+
+### V16-F-0086-OFFLOAD — RETIRED_CONFIRMED
+Remote 0ac66e231fb6ab75b0d4866089287115e6d4e8bb, complete tree 5364ab5304a523316fd1b7cab4f19b1643a75496 exact source absent; historical f166ca814d9c449d6b0360076c7848e72693b0d4 fetched from ancestor a86a91d50572e1086545bc8fc0d634dcdc9ee2dd, ancestry ahead; prompt c6f4fe3a6b795f41dfd324ad0ddd9cac4c9874fe unchanged, queue/index pins unchanged; certificate bc6cf43226c3eb435f6cbde5d4cecc31ccb3d049 and deletion checkpoint read back. Resumed after Code Mode per-invocation limit; no further deletion before reconciliation. Queue/index reconciled. No DT tests. Remaining 119 originals, subject to recount; v1 exact certificate pending individual E.
