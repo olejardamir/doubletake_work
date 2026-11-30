@@ -1769,3 +1769,8 @@ Document falsifiers compared: forged verified flag and same-looking goal; droppe
 ### V16-E-0074-a6f50cb1fedf — guarded deletion / finalization pending
 
 Certificate V16-AE-0074-a2bfef2fa5da, parent a6f50cb1fedfb0ad52d396c168877cf3c039b5af, source 734ce4e681d458cc8939b7ab7074f543cedcde7d, prompt 28316f39b276b58053cfe780595ae02dc502aeac; exact source removed in this transaction only. After fresh remote tree absence, recover intro d88253696ed8abf769846b7f518ea19412fae5be and reconcile queue/index/shard. Do not repeat deletion.
+
+
+### V16-F-0074-5fb1de1c3c43 — RETIRED_CONFIRMED
+
+V16-F-0074-5fb1de1c3c43: RETIRED_CONFIRMED / SAME_AGENT_VERIFIED; original 734ce4e681d458cc8939b7ab7074f543cedcde7d recovered at d88253696ed8abf769846b7f518ea19412fae5be, intro ancestry ahead; certificate a6f50cb1fedfb0ad52d396c168877cf3c039b5af, deletion 5fb1de1c3c431439417901a87e70a11a3c0c0a89, exact absence in nontruncated remote tree 98718b13dde61f150184ebe845a43404f3152ad9; surviving prompt 28316f39b276b58053cfe780595ae02dc502aeac unchanged. Rights scope project engineering prose only, not cited excerpt. 105 live originals (92 root, 13 clustered, zero incoming), 112 prompts. Next A review self-regulation/0072–0073 original 6adb3cb2315efb91c6603c454eb5139ae447d814 and exact dependencies; Google Agent_X 0059 rights/fidelity and 0094 employment/IP restrictions remain explicit unresolved blockers rather than ignored or retired. No private DT or tests.
