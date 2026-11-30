@@ -1549,3 +1549,8 @@ Revision bridge V16-RB-0064-OFFLOAD-54ae5b2b1de7: previous v1 certificate 260831
 
 ### V16-E-0064-OFFLOAD-caa714a41fc3 — deletion awaiting remote verification
 Certificate read back at caa714a41fc3445064ab5cd491a88bdc03415944; exact scrapyard/DOUBLETAKE_IMPASSE_NATIVE_COGNITIVE_CONTROL_FINAL_EVIDENCE_CLOSURE_OFFLOADED_2026-10-05.md ad30cc36f154c42fb524584b6db13a27fdb956a5; prompt a401002d58d849005c1b04ccb8ec786e15d7d7d8; shard 3e9baa56e5f208afc33b3a1740afe7ef481e6690, queue 7740bad23e55e793f2f77a7902bc2721e63c4db3, index c6604b011ca715fa9b51c77e8856536ac87df63b. Delete only this original by guarded tree/commit/ref CAS. Prior v1 certificate bridged, no second deletion; DT-IP-0067 separate. Next remote complete tree absence, retained historical source/ancestry, prompt/queue/index/shard readback and finalization. Not RETIRED_CONFIRMED yet.
+
+
+### V16-F-0064-OFFLOAD-dd26b9c3e24e — RETIRED_CONFIRMED
+
+V16-F-0064-OFFLOAD-dd26b9c3e24e: RETIRED_CONFIRMED / SAME_AGENT_VERIFIED; certificate caa714a41fc3445064ab5cd491a88bdc03415944; deletion dd26b9c3e24ea66829608975d39d47eccb559c2e; exact path absent in fresh nontruncated remote main tree f5f06241f1b627e6bbc2ea45055350e40e3780ce; historical fb4adc4b9d92f06db8682c3c0ab8f4a653637d70 refetched at reachable ancestor a86a91d50572e1086545bc8fc0d634dcdc9ee2dd; compact ad30cc36f154c42fb524584b6db13a27fdb956a5 refetched at certificate parent; prompt a401002d58d849005c1b04ccb8ec786e15d7d7d8 unchanged; prior v1 bridge retained, no new credit for v1. No private DT access/tests. Queue/index exact row finalized. 113 live originals (100 root, 13 clustered, zero incoming), 112 prompts; physical deletion occurred before this invocation. Next A: remaining review-ready source packets; no pending deletion for this source.
