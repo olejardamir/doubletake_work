@@ -1656,3 +1656,8 @@ Document-level falsifiers compared: fixture/HTTP200 flag, fake grant/no broker, 
 ### V16-E-0077-LIVE-a4665b5e2406 — deletion awaiting remote verification
 
 Certificate V16-AE-0077-LIVE-a13eedd4a696 read back at a4665b5e2406565ce8074057865ee9a60e1e8c76; source 02dac1150c845e09a300b17aa1928a3d8faae7bc, prompt b2e26acfb43e4a50c9a7271272fd46b7adefb47d, shard 9ab3a3eb6de6a93fc78be14b8f9293c4256b7a4c, queue da15838f7fa94b9742c4e1d7aaa25ac4639febb6, index 06c160db4e5839c1ba66f579cbee481f2dff0ed9. Exact single companion deletion with this checkpoint only. Next remote absence, both historical revisions and surviving pins, then finalization. No other source deletion.
+
+
+### V16-F-0077-LIVE-5fc6b13c9277 — RETIRED_CONFIRMED
+
+V16-F-0077-LIVE-5fc6b13c9277: RETIRED_CONFIRMED / SAME_AGENT_VERIFIED; compact 02dac1150c845e09a300b17aa1928a3d8faae7bc at 0706d8a8016162dc2e75577fc774f61ec1448f4c, original 0d45870461370a7f9588d6abe39de2ad86760465 at a86a91d50572e1086545bc8fc0d634dcdc9ee2dd, both fetched, introduction ancestry ahead; certificate a4665b5e2406565ce8074057865ee9a60e1e8c76, deletion 5fc6b13c927724bb5a753ce8b0977ffa267ad794, exact absence in nontruncated remote tree 778b051bd79eacc7d85b0d61cc97ccaef766f2d1, surviving prompt b2e26acfb43e4a50c9a7271272fd46b7adefb47d unchanged. Only companion retired; other three 0077 sources unchanged. 109 live originals (96 root, 13 clustered, zero incoming), 112 prompts. Next A primary 0077 source 4868c682a00e04c891e8268810931e05cd47ccbe; preserve §11 companion certificate if prompt amended, verify bridge. No private DT, source provider, browser or application tests.
