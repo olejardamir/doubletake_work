@@ -101,3 +101,6 @@ Live cluster 70348cf47b9a610a34018ba2d77c0be051fd95ab, three originals read (SPR
 
 ### V15-SNAPSHOT-P-0097-fce4b3e80e79
 Full live cluster b37858eed3b49bcde4b91478d451be2688a078e2 and both complete historical originals (678/488 lines) read; exact removal lineages verified in root_A-D. DT-IP-0097 53cbb464b28ccfc0471ad96ac437cd2b0e56e6e8 §§1–5; consumer-evidenced snapshot membership/self-exclusion falsifier and paired canonical equality distinct; reuse 0039/0045/0046/0051/0095. Review/rights pending, retain. Next live root inventory reconciliation: intersect tree with shard rows and existing mapped notes; prioritize unmapped live sources, not historical deleted records.
+
+### V15-HARVEST-UI-0094-49053293ad9b — prompt revision binding
+CL-HARVEST-001 597ce92067daa20db662e6bb4f997177ddae0d00, previously mapped in DT-IP-0094 §§1–7 at 788ff976382e55c1590d4d3c05a4a0ccdc563066, remains unchanged and retained; new prompt fd6b097448157026c8fda9fbd3d914d3fb448748 appends §8 without changing §§1–7. Independent review pending for current full prompt and source lineage; no retirement or independent verdict.
