@@ -1684,3 +1684,8 @@ Earlier companion certificate V16-AE-0077-LIVE-a13eedd4a696 at a4665b5e2406565ce
 ### V16-E-0077-PRIMARY-2c8c903824ca — deletion awaiting remote verification
 
 Certificate V16-AE-0077-PRIMARY-123d65ddf658 read back at 2c8c903824ca1fafd8a5910620dbb812af914e6a; source 4868c682a00e04c891e8268810931e05cd47ccbe, prompt 051d32a417666749847fbcd810b7ee7514dd50e3, shard 26c99fe1e515b16f778e3d79a4d73e2f1d50316c, queue 63a7a62ca2f7dd006aa29bd711568476f66f32e7, index 9cfab0d2f239a270538350a383dc0e118b7255ec. Exact individually guarded primary deletion and this checkpoint only; next remote absence/history verification then F. Other source lineages untouched.
+
+
+### V16-F-0077-PRIMARY-1a8e96aac4c5 — RETIRED_CONFIRMED
+
+V16-F-0077-PRIMARY-1a8e96aac4c5: RETIRED_CONFIRMED / SAME_AGENT_VERIFIED; source 4868c682a00e04c891e8268810931e05cd47ccbe recovered at a86a91d50572e1086545bc8fc0d634dcdc9ee2dd, introduction ancestry ahead; certificate 2c8c903824ca1fafd8a5910620dbb812af914e6a, deletion 1a8e96aac4c5bb6899c017d5fb45d78dbfa294fd, exact absence in nontruncated remote tree ed2cd3afd879fc529241504f060ce79e45a2259c, prompt 051d32a417666749847fbcd810b7ee7514dd50e3 unchanged. Earlier companion certificate preserved via V16-RB-0077-LIVE-123d65ddf658. Primary and companion retired; adaptive v2 and multi-engine master retained. 108 live originals (95 root, 13 clustered, zero incoming), 112 prompts. Next A adaptive v2 source 94af46971f70a9cfdacce8e81118bff0f1dda658; preserve prior two source certificates if prompt amended, verify bridge. No private DT, network, browser or application tests.
