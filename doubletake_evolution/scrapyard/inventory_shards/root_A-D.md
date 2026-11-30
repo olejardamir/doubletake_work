@@ -1428,3 +1428,6 @@ Exact scrapyard/DOUBLETAKE_DETERMINISTIC_BORG_PROVIDER_AUTHORITY_DELTA_CLOSURE_v
 
 ### V16-E-0065-2fe558b7524a — retirement transaction awaiting verification
 Certificate 2fe558b7524aedaee6890601cd92fb3e83bab3eb read back; exact source 0688680d6b98623e2c3e23eaf5bdc149503441b4, prompt bb88330f9fe3a65894b2acc5bce708f8c7162985, shard 36e77fc97f33b193edba4fedf2bc36772e6ec226, queue f5992e31912e09c964cd55c5c943d323981497a3, index 3dd36290e4d0706cd07e4516e3e63f015649fe49. Delete only scrapyard/DOUBLETAKE_DETERMINISTIC_BORG_PROVIDER_AUTHORITY_DELTA_CLOSURE_v1.0.md with expected-head guard; verify remote absence and historical ancestry before finalization. Not RETIRED_CONFIRMED yet.
+
+### V16-F-0065-e6f5a88b536e — RETIRED_CONFIRMED
+Remote main e6f5a88b536e26c4c336b89aa76e93901319e7e1, complete recursive tree f349f2a019bb2dbd65b22da7a33963176b071a45; exact source absent, historical introduction fetched 281e60be2f4772948a4fbb5788a6c4f985a5d806, ancestor ahead, prompt bb88330f9fe3a65894b2acc5bce708f8c7162985 preserved, certificate 2fe558b7524aedaee6890601cd92fb3e83bab3eb and deletion checkpoint verified. Queue H-0065-CALLER-CLOSURE and index DT-IP-0065 reconciled. No implementation/tests. Remaining 120 live originals (107 root,13 clustered),112 prompts subject to recount; no pending deletion.
