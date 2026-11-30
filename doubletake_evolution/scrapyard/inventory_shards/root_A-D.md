@@ -1735,3 +1735,8 @@ Actual documentary falsifier comparisons: eight irrelevant references before rel
 ### V16-RB-0077-MULTI-618d842641bd — compatible revision bridge for three earlier certificates
 
 Companion V16-AE-0077-LIVE-a13eedd4a696 (b2e26acfb43e4a50c9a7271272fd46b7adefb47d), primary V16-AE-0077-PRIMARY-123d65ddf658 (051d32a417666749847fbcd810b7ee7514dd50e3), adaptive V16-AE-0077-ADAPTIVE-be8d61c1804a (fd7422249c539b43d403f624bd77839680b47eff), prior compatible bridges and individual physical absence proofs retained. Exact §§1–13 whole-byte prefix preserved at 3a57af85d857272cb54b5d968a07a08212ae52df; new §14 adds stronger source/claim evidence, same-run browser, provider policy, host/resource/owner constraints and conjunctive completion, no weaker authorization/fixture/live semantics, no contradiction to B1/B7, prior G/A gates, or nonresearch owner exclusion. New report roster conditional to multi-engine source. Bridge prior certified predicates to 3a57af85d857272cb54b5d968a07a08212ae52df only, not fresh independent verdict, no repeat deletion credit.
+
+
+### V16-E-0077-MULTI-7bad49ab783c — deletion awaiting remote verification
+
+Certificate V16-AE-0077-MULTI-618d842641bd read back at 7bad49ab783ce1974c73cdc4972900c14450afa9; source 9856cb1dcf68c157e97a9398393bf4c1007a714b, prompt 3a57af85d857272cb54b5d968a07a08212ae52df, shard 2bc87a687edf730e6c79fccf72fc6d7e3da3e7d8, queue e6dc57e6b86f2a0caf55430b7a3211b50166c7f1, index 788ca1fdc1d7d62fc6ea9fec3c59fb7331d1b401. Exact individually guarded multi-engine deletion and this checkpoint only; next remote absence/history verification then F.
